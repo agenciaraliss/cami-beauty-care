@@ -1,5 +1,5 @@
 (function () {
-  if (window.__cbcSecs3) return; window.__cbcSecs3 = 1;
+  if (window.__cbcSecs3 || !document.querySelector('.js-home-sections-container')) return; window.__cbcSecs3 = 1;
   var css = `
 /* ---------- base comum ---------- */
 .cbc-sec{padding:84px 0;position:relative}
