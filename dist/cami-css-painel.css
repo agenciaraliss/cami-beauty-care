@@ -1,0 +1,1 @@
+html:not(.cbc-ok) .js-head-main,html:not(.cbc-ok) footer.js-footer,html:not(.cbc-ok) .js-home-sections-container,html:not(.cbc-ok) .js-item-product{opacity:0;animation:cbcShow 0s 3s forwards}@keyframes cbcShow{to{opacity:1}}
