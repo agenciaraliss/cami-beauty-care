@@ -20,6 +20,9 @@
 .cbc-search .js-search-input-submit:before,.cbc-search .js-search-input-submit:after{display:none!important}
 .cbc-search .js-empty-search{right:52px!important;top:50%!important;transform:translateY(-50%)!important;background:var(--header-foreground-opacity-50)!important}
 .cbc-search .form-group{position:relative;margin:0}
+/* iPhone: o tema Recife põe .form-control-ios (width 133% + scale .75) nos campos; desfaz e usa 16px pra não dar zoom */
+.cbc-h input.form-control-ios,.cf input.form-control-ios,.cbc-gd input.form-control-ios{transform:none!important;-webkit-transform:none!important;width:100%!important;max-width:100%!important;font-size:16px!important}
+@media (max-width:767px){.cbc-search input[name=q],.cf-trk input{font-size:16px!important}}
 .cbc-search input.js-search-input,.cbc-search input[name=q]{width:100%;height:48px;border-radius:999px;border:1px solid var(--header-foreground-opacity-20)!important;background:var(--main-background)!important;color:var(--header-foreground)!important;padding:0 60px 0 24px!important;font:400 14px var(--body-font)!important;box-shadow:none!important;outline:0;transition:border-color .25s,box-shadow .25s}
 .cbc-search input[name=q]::placeholder{color:var(--header-foreground-opacity-50)}
 .cbc-search input[name=q]:focus{border-color:var(--accent-color)!important;box-shadow:0 0 0 4px var(--header-foreground-opacity-10)!important}

@@ -237,8 +237,8 @@
     var f = (c ? c.f : []).map(function (g) {
       return { l: g.l, o: g.o.filter(function (o) { var r = o[1]; return r.kw || (r.dec ? !!nDec : !!kid(n, r.sub)); }) };
     }).filter(function (g) { return g.o.length; });
-    return { node: n, f: f };
-  });
+    return { node: n, f: f, cat: !!c || !!(n.kids && n.kids.length) };
+  }).filter(function (x) { return x.cat; }); /* links de página (Quem somos, políticas) no menu principal ficam fora do guia */
   var WA = (document.querySelector('a[href*="wa.me"],a[href*="api.whatsapp"],a[href*="whatsapp.com/send"]') || {}).href || '';
   var gu = document.createElement('section'); gu.className = 'cbc-sec cbc-guia';
   gu.innerHTML = '<div class="cbc-sec-in"><div class="cbc-gd"><div class="cbc-gd-l"><span class="cbc-gd-lb">Comece por aqui</span><h2 class="cbc-gd-h">O que você procura hoje?</h2><ul class="cbc-gd-list">' +
