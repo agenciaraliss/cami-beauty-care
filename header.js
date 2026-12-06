@@ -21,7 +21,10 @@
 .cbc-search .js-empty-search{right:52px!important;top:50%!important;transform:translateY(-50%)!important;background:var(--header-foreground-opacity-50)!important}
 .cbc-search .form-group{position:relative;margin:0}
 /* iPhone: o tema Recife põe .form-control-ios (width 133% + scale .75) nos campos; desfaz e usa 16px pra não dar zoom */
-.cbc-h input.form-control-ios,.cf input.form-control-ios,.cbc-gd input.form-control-ios{transform:none!important;-webkit-transform:none!important;width:100%!important;max-width:100%!important;font-size:16px!important}
+.cbc-h input.form-control-ios,.cf input.form-control-ios,.cbc-gd input.form-control-ios,.js-product-container input.form-control-ios,.contact-page input.form-control-ios,.account-page input.form-control-ios,.cbc-404 input.form-control-ios{transform:none!important;-webkit-transform:none!important;width:100%!important;max-width:100%!important;font-size:16px!important;padding-top:0!important;padding-bottom:0!important;line-height:1.25!important;min-height:0!important;margin-top:0!important;margin-bottom:0!important;transform-origin:center!important;vertical-align:middle}
+/* iPhone: texto do campo sempre no meio da moldura */
+.cf-nl input[type=email],.cf-trk input,.cbc-sh2-trk input,.cbc-404 input,.product-shipping-calculator input{-webkit-appearance:none!important;appearance:none!important;padding-top:0!important;padding-bottom:0!important;line-height:1.25!important;box-sizing:border-box!important}
+.cf-nl form,.cf-trk form{align-items:center!important}
 @media (max-width:767px){.cbc-search input[name=q],.cf-trk input{font-size:16px!important}}
 .cbc-search input.js-search-input,.cbc-search input[name=q]{width:100%;height:48px;border-radius:999px;border:1px solid var(--header-foreground-opacity-20)!important;background:var(--main-background)!important;color:var(--header-foreground)!important;padding:0 60px 0 24px!important;font:400 14px var(--body-font)!important;box-shadow:none!important;outline:0;transition:border-color .25s,box-shadow .25s}
 .cbc-search input[name=q]::placeholder{color:var(--header-foreground-opacity-50)}
