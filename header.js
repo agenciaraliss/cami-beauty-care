@@ -9,9 +9,9 @@
 .cbc-h a{color:inherit;text-decoration:none}
 .cbc-h svg{display:block;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
 .cbc-wrap{max-width:1280px;margin:0 auto;padding:0 40px}
-.cbc-top{display:grid;grid-template-columns:1fr min(580px,42vw) 1fr;align-items:center;gap:32px;height:92px}
+.cbc-top{display:grid;grid-template-columns:1fr min(580px,42vw) 1fr;align-items:center;gap:32px;height:112px}
 .cbc-brand{display:flex;align-items:center;gap:14px;justify-self:start;min-width:0}
-.cbc-brand img{width:72px;height:72px;object-fit:contain;border-radius:50%;flex:none}
+.cbc-brand img{width:96px;height:96px;object-fit:contain;border-radius:50%;flex:none}
 .cbc-brand-name{font-family:var(--heading-font);font-size:19px;font-weight:600;letter-spacing:.01em;line-height:1.1;white-space:nowrap}
 .cbc-brand-name small{display:block;font-family:var(--body-font);font-size:10.5px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;opacity:.6;margin-top:5px}
 .cbc-search{position:relative;width:100%}

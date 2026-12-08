@@ -16,8 +16,8 @@
 .cbc-h.cbc-mini .section-adbar{margin-top:calc(var(--cbc-ad,36px) * -1);opacity:0;pointer-events:none}
 .cbc-burger,.cbc-sbtn{display:none}
 @media (min-width:768px){
-  .cbc-h.cbc-mini .cbc-top{height:70px}
-  .cbc-h.cbc-mini .cbc-brand img{width:52px;height:52px}
+  .cbc-h.cbc-mini .cbc-top{height:80px}
+  .cbc-h.cbc-mini .cbc-brand img{width:64px;height:64px}
 }
 /* ---- gaveta ---- */
 .cbc-dw-bg{position:fixed;inset:0;background:rgba(40,26,16,.38);opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s;z-index:20040}
@@ -63,11 +63,11 @@ html.cbc-dw-open,html.cbc-dw-open body{overflow:hidden}
 /* ---------------- MOBILE ---------------- */
 @media (max-width:767px){
   .cbc-wrap{padding:0 14px}
-  .cbc-top{grid-template-columns:1fr auto 1fr;grid-template-areas:"l b r" "s s s";grid-template-rows:64px auto;gap:0 8px;height:auto!important}
+  .cbc-top{grid-template-columns:1fr auto 1fr;grid-template-areas:"l b r" "s s s";grid-template-rows:80px auto;gap:0 8px;height:auto!important}
   .cbc-burger{grid-area:l;justify-self:start;display:flex;align-items:center;justify-content:center;width:42px;height:42px;margin-left:-6px;border:0;background:none;color:inherit;padding:0}
   .cbc-burger svg{width:26px;height:26px}
   .cbc-brand{grid-area:b;justify-self:center}
-  .cbc-brand img{width:48px;height:48px}
+  .cbc-brand img{width:66px;height:66px}
   .cbc-acts{grid-area:r;gap:0;margin-right:-6px}
   .cbc-act{padding:3px;gap:0}
   .cbc-bub{width:38px;height:38px}
